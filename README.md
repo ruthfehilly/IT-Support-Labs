@@ -11,4 +11,4 @@ All scenarios use a training environment and fictional user details.
 
 ## Walkthroughs
 
-1. My first walkthrough will investigate a user who cannot sign in to their Windows PC.
+01. My first walkthrough will investigate a user who cannot sign in to their Windows PC.
