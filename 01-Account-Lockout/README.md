@@ -1,4 +1,4 @@
-# 01. Account Lockout Investigation
+# 01. Account Lockout
 
 ## Scenario
 
