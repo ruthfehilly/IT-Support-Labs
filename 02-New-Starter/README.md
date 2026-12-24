@@ -1,4 +1,4 @@
-# 02. New Starter
+# 02. New Starter - Account Setup and Permissions
 
 ## Scenario
 
