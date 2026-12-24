@@ -11,4 +11,5 @@ All scenarios use a training environment and fictional user details.
 
 ## Walkthroughs
 
-01. My first walkthrough will investigate a user who cannot sign in to their Windows PC.
+01. Account Lockout
+02. New Starter 
